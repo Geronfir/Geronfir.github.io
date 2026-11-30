@@ -80,15 +80,13 @@
   <header>
     <div class="eyebrow">Portfolio</div>
     <h1>Geronfir</h1>
-    <div class="tagline">Android &amp; embedded developer — terminal-first, now on a laptop.</div>
+    <div class="tagline">Android &amp; embedded developer — small, sharp projects.</div>
     <p class="lede">
-      I started out building and shipping real software from an Android phone: a
-      full Linux environment in Termux, a persistent tmux workspace, ESP32-S3
-      firmware over Wi-Fi OTA, and GitHub Actions as my build machine. Everything
-      below was originally written, compiled, tested and released from that
-      phone — and the constraints made the work sharper, not weaker. That
-      terminal-first workflow carried over to the laptop, where I now also use AI
-      agents to plan and ship side projects.
+      I build small, sharp software: an Android widget that spells the time in
+      words, a real-time voice assistant on an ESP32-S3, and a dual-pane plugin
+      for the terminal file manager. Each project is a study in doing more with
+      less — tested, scripted and shipped. The setup behind the work is described
+      under Tooling below.
     </p>
   </header>
 
@@ -174,6 +172,24 @@
     <li>Ship from wherever you are: write, push, build in CI, pull the artifact back.</li>
     <li>Measure before optimising: token budgets, binary size, thermal headroom.</li>
   </ul>
+
+  <h2>Tooling</h2>
+  <div class="card case">
+    <h3>Where the work happens</h3>
+    <p>
+      The first versions of these projects were built on an Android phone: a full
+      Linux environment through <strong>Termux + proot (Debian)</strong>, a
+      persistent <strong>tmux</strong> workspace, firmware flashed to the
+      <strong>ESP32-S3</strong> over Wi-Fi OTA, and <strong>GitHub Actions</strong>
+      as the build machine for APK compilation and signing.
+    </p>
+    <p>
+      I now work from a laptop, and the workflow is deliberately the same:
+      scripted, reproducible builds, a terminal-first editor, and CI as the place
+      where artifacts are produced. The phone setup was a constraint, not a goal —
+      the habits it forced are the part I kept.
+    </p>
+  </div>
 
   <h2>Contact</h2>
   <div class="links">
